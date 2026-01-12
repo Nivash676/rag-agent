@@ -1,0 +1,8 @@
+SUBJECT: MACHINE LEARNING (ML)
+Machine Learning is a subset of AI that focuses on building systems that learn from data to improve performance on a specific task. Unlike traditional programming, ML algorithms use statistical methods to identify patterns. Common types include Supervised Learning (using labeled data), Unsupervised Learning (finding hidden structures in unlabeled data), and Reinforcement Learning (learning through trial and error).
+
+SUBJECT: DEEP LEARNING (DL)
+Deep Learning is a specialized subfield of Machine Learning based on Artificial Neural Networks with multiple layers (hence "deep"). While standard ML models might require manual feature engineering, DL models can automatically discover the features needed for classification. It is the technology behind advanced applications like image recognition, natural language translation, and autonomous driving.
+
+SUBJECT: NEURAL NETWORKS
+Artificial Neural Networks (ANNs) are computational models inspired by the biological structure of the human brain. They consist of interconnected nodes called "neurons" organized into three main layers: the Input Layer, Hidden Layers (where the computation happens), and the Output Layer. In Deep Learning, the "Hidden Layers" can number in the hundreds or thousands, allowing the model to learn extremely complex patterns.
